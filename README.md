@@ -1,0 +1,1 @@
+# Practica-6-Modelado-de-problemas-aplicados-a-la-ingenier-a-Civil
